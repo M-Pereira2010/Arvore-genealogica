@@ -13,9 +13,3 @@ O trabalho foi desenvolvido em formato digital, utilizando uma representação o
 - **Motorista de van escolar:** profissional responsável pelo transporte seguro dos estudantes entre suas casas e a escola, seguindo as regras de trânsito.
 
 - **Manicure e pedicure:** profissional que realiza cuidados com as unhas das mãos e dos pés, como limpeza, corte, lixamento e esmaltação.
-
-## Árvore Genealógica
-
-A imagem abaixo é a imagem original enviada para o trabalho, sem recriação ou alteração.
-
-![Árvore Genealógica](arvore-genealogica.png)
