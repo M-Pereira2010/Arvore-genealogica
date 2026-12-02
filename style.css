@@ -1,6 +1,0 @@
-*{box-sizing:border-box}
-html,body{margin:0;min-height:100%;background:#191919}
-body{font-family:Arial,Helvetica,sans-serif}
-.page{min-height:100vh;display:flex;justify-content:center;align-items:flex-start;padding:0;overflow:auto}
-.tree-image{display:block;width:1238px;height:925px;max-width:none}
-@media(max-width:1238px){.page{justify-content:flex-start}}
