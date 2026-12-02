@@ -16,4 +16,6 @@ O trabalho foi desenvolvido em formato digital, utilizando uma representação o
 
 ## Árvore Genealógica
 
-![Árvore Genealógica](arvore-genealogica.svg)
+A imagem abaixo é a imagem original enviada para o trabalho, sem recriação ou alteração.
+
+![Árvore Genealógica](arvore-genealogica.png)
