@@ -1,5 +1,1 @@
-const button=document.getElementById('toggleTheme');
-button.addEventListener('click',()=>{
-  document.body.classList.toggle('light');
-  button.textContent=document.body.classList.contains('light')?'🌙':'☀️';
-});
+document.documentElement.lang="pt-BR";
