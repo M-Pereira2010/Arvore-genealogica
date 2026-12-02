@@ -1,13 +1,13 @@
-# Arvore-genealogica - Miguel Pereira Nogueira
+# Árvore Genealógica — Miguel Pereira Nogueira
 
-### Resumo da atividade
+## Resumo da atividade
 
-A atividade consiste na criação de uma árvore genealógica, apresentando os principais familiares e suas respectivas profissões. A árvore organiza os familiares de forma visual, mostrando os avós, pais, padrasto, madrasta, irmãos e outros parentes, além de indicar algumas relações familiares, como casamentos anteriores e separações.
+A atividade consiste na criação de uma árvore genealógica, apresentando os principais familiares e suas respectivas profissões. A árvore organiza os familiares de forma visual, mostrando os avós, pais, padrasto e madrasta, além da separação entre Camilo e Aline.
 
-Também foram pesquisadas informações sobre algumas profissões presentes na família, como zelador de edifício, manicure e pedicure e motorista de van escolar. Essas informações ajudam a conhecer melhor as atividades profissionais realizadas pelos familiares.
-
-O trabalho foi desenvolvido em formato digital, utilizando uma página organizada em blocos para facilitar a visualização da estrutura familiar.
+O trabalho foi desenvolvido em formato digital, com uma representação visual organizada em blocos e cores diferentes para identificar o lado do pai, o lado da mãe e Miguel.
 
 ## Árvore Genealógica
+
+A imagem abaixo segue o modelo visual enviado para a atividade.
 
 ![Árvore Genealógica](arvore-genealogica.svg)
