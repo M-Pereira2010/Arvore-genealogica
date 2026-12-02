@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Árvore Genealógica — Miguel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Árvore Genealógica</h1>
+      <p>Família de Miguel</p>
+    </div>
+    <button id="toggleTheme" aria-label="Alternar tema">☀️</button>
+  </header>
+
+  <main>
+    <section class="tree-wrap">
+      <div class="tree">
+        <div class="generation grandparents">
+          <div class="side paternal">
+            <div class="couple">
+              <article class="person"><h3>Dilson</h3><p>avô paterno</p><span>Zelador predial</span></article>
+              <article class="person"><h3>Cecília</h3><p>avó paterna</p><span>Funcionária pública</span></article>
+            </div>
+            <div class="connector down"></div>
+            <article class="person child"><h3>Camilo</h3><p>pai</p><span>Gestor de vendas — STEL</span></article>
+          </div>
+
+          <div class="side maternal">
+            <div class="couple">
+              <article class="person"><h3>Mauro</h3><p>avô materno</p><span>Loja de máquinas</span></article>
+              <article class="person"><h3>Maria</h3><p>avó materna</p><span>Lava louça — restaurante</span></article>
+            </div>
+            <div class="connector down"></div>
+            <article class="person child"><h3>Aline</h3><p>mãe</p><span>Van escolar</span></article>
+          </div>
+        </div>
+
+        <div class="parents-row">
+          <div class="step-parent"><article class="person paternal"><h3>Verônica</h3><p>madrasta</p><span>Manicure e pedicure</span></article></div>
+          <div class="main-parents">
+            <article class="person paternal"><h3>Camilo</h3><p>pai</p><span>Gestor de vendas — STEL</span></article>
+            <div class="relationship separated">separados</div>
+            <article class="person maternal"><h3>Aline</h3><p>mãe</p><span>Van escolar</span></article>
+          </div>
+          <div class="step-parent"><article class="person maternal"><h3>Bryan</h3><p>padrasto</p><span>Van escolar</span></article></div>
+        </div>
+
+        <div class="step-children">
+          <div class="branch">
+            <div class="branch-title">Filhos de Bryan — antigo casamento</div>
+            <div class="mini-row">
+              <article class="person small"><h3>Nicholas</h3><span>Estudante</span></article>
+              <article class="person small"><h3>Enzo</h3><span>Estudante</span></article>
+            </div>
+          </div>
+          <div class="branch">
+            <div class="branch-title">Filho de Verônica — antigo casamento</div>
+            <article class="person small"><h3>Igor</h3><span>Estudante</span></article>
+          </div>
+        </div>
+
+        <div class="miguel-connection"></div>
+        <article class="person miguel"><h2>Miguel</h2><p>estudante</p></article>
+
+        <div class="babies">
+          <div class="baby-line"></div>
+          <article class="person baby"><h3>Lizzie</h3><p>bebê</p></article>
+          <article class="person baby"><h3>Matias</h3><p>bebê</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="legend">
+      <span><i class="dot paternal"></i>Lado do pai</span>
+      <span><i class="dot maternal"></i>Lado da mãe</span>
+      <span><i class="dot miguel-dot"></i>Miguel</span>
+      <span><i class="dash"></i>Separados</span>
+    </section>
+  </main>
+
+  <footer>
+    <small>Árvore genealógica pessoal • Projeto de Miguel</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
