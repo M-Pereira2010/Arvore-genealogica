@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="#101214"/>
+<text x="800" y="55" fill="#fff" font-family="Arial" font-size="34" text-anchor="middle" font-weight="700">Árvore Genealógica — Miguel</text>
+
+<!-- connectors -->
+<g stroke="#8b9298" stroke-width="4" fill="none" stroke-linecap="round">
+<path d="M180 160 V220 H390 V270"/><path d="M420 160 V220 H390 V270"/>
+<path d="M1180 160 V220 H1210 V270"/><path d="M1420 160 V220 H1210 V270"/>
+<path d="M390 335 V390 H800 V455"/><path d="M1210 335 V390 H800 V455"/>
+<path d="M230 640 V710 H500 V760"/><path d="M430 640 V710 H500 V760"/>
+<path d="M1180 640 V710 H1100 V760"/>
+<path d="M500 825 V885 H800 V930"/><path d="M1100 825 V885 H800 V930"/>
+</g>
+
+<!-- cards -->
+<g font-family="Arial" text-anchor="middle">
+<g fill="#285c42"><rect x="90" y="100" width="220" height="75" rx="18"/><rect x="310" y="100" width="220" height="75" rx="18"/><rect x="250" y="270" width="280" height="70" rx="18"/></g>
+<text x="200" y="130" fill="#fff" font-size="24" font-weight="700">Dilson</text><text x="200" y="157" fill="#d9eee2" font-size="17">Zelador predial</text>
+<text x="420" y="130" fill="#fff" font-size="24" font-weight="700">Cecília</text><text x="420" y="157" fill="#d9eee2" font-size="17">Funcionária pública</text>
+<text x="390" y="300" fill="#fff" font-size="24" font-weight="700">Camilo</text><text x="390" y="326" fill="#d9eee2" font-size="17">Pai • Gestor de vendas da STEL</text>
+
+<g fill="#6b432f"><rect x="1070" y="100" width="220" height="75" rx="18"/><rect x="1290" y="100" width="220" height="75" rx="18"/><rect x="1070" y="270" width="280" height="70" rx="18"/></g>
+<text x="1180" y="130" fill="#fff" font-size="24" font-weight="700">Mauro</text><text x="1180" y="157" fill="#f1dfd4" font-size="17">Loja de máquinas</text>
+<text x="1400" y="130" fill="#fff" font-size="24" font-weight="700">Maria</text><text x="1400" y="157" fill="#f1dfd4" font-size="17">Restaurante • lava pratos</text>
+<text x="1210" y="300" fill="#fff" font-size="24" font-weight="700">Aline</text><text x="1210" y="326" fill="#f1dfd4" font-size="17">Mãe • Van escolar</text>
+
+<g fill="#6b432f"><rect x="40" y="455" width="280" height="75" rx="18"/><rect x="1280" y="455" width="280" height="75" rx="18"/></g>
+<text x="180" y="486" fill="#fff" font-size="24" font-weight="700">Verônica</text><text x="180" y="514" fill="#f1dfd4" font-size="17">Madrasta • Manicure e pedicure</text>
+<text x="1420" y="486" fill="#fff" font-size="24" font-weight="700">Bryan</text><text x="1420" y="514" fill="#f1dfd4" font-size="17">Padrasto • Motorista de van escolar</text>
+
+<rect x="610" y="455" width="380" height="90" rx="20" fill="#555b61"/>
+<text x="800" y="492" fill="#fff" font-size="30" font-weight="700">Miguel</text><text x="800" y="523" fill="#e5e7e9" font-size="18">Estudante</text>
+
+<g fill="#6b432f"><rect x="90" y="570" width="280" height="70" rx="18"/><rect x="390" y="570" width="280" height="70" rx="18"/><rect x="930" y="570" width="280" height="70" rx="18"/></g>
+<text x="230" y="598" fill="#fff" font-size="23" font-weight="700">Igor</text><text x="230" y="624" fill="#f1dfd4" font-size="17">Filho da Verônica • Estudante</text>
+<text x="530" y="598" fill="#fff" font-size="23" font-weight="700">Lizzie</text><text x="530" y="624" fill="#f1dfd4" font-size="17">Bebê • separada</text>
+<text x="1070" y="598" fill="#fff" font-size="23" font-weight="700">Nicholas</text><text x="1070" y="624" fill="#f1dfd4" font-size="17">Filho do Bryan • Estudante</text>
+
+<rect x="1230" y="570" width="280" height="70" rx="18" fill="#6b432f"/>
+<text x="1370" y="598" fill="#fff" font-size="23" font-weight="700">Enzo</text><text x="1370" y="624" fill="#f1dfd4" font-size="17">Filho do Bryan • Estudante</text>
+
+<rect x="675" y="760" width="250" height="70" rx="18" fill="#6b432f"/>
+<text x="800" y="788" fill="#fff" font-size="23" font-weight="700">Matias</text><text x="800" y="814" fill="#f1dfd4" font-size="17">Bebê • separado</text>
+</g>
+
+<text x="800" y="950" fill="#9da3a8" font-family="Arial" font-size="16" text-anchor="middle">Avós • Pais • Padrasto/Madrasta • Filhos • Relações anteriores</text>
+</svg>
