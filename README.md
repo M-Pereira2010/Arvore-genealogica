@@ -2,7 +2,18 @@
 
 ## Resumo da atividade
 
-A atividade consiste na criação de uma árvore genealógica, apresentando os principais familiares e suas respectivas profissões. A árvore organiza os familiares de forma visual, mostrando os avós, pais, padrasto e madrasta, além das relações familiares.
+A atividade consiste na criação de uma árvore genealógica, apresentando os principais familiares de Miguel e suas respectivas profissões. A árvore organiza os familiares de forma visual, mostrando os avós, pais, padrasto, madrasta e outros parentes.
 
-O trabalho foi desenvolvido em formato digital. A imagem final da atividade deve ser a imagem original enviada pelo aluno, sem recriação ou alteração do conteúdo.
+O trabalho foi desenvolvido em formato digital, utilizando uma representação organizada para facilitar a visualização da estrutura familiar e das informações sobre cada pessoa.
 
+## Pesquisa das profissões
+
+- **Gestor de vendas:** profissional responsável por organizar e acompanhar as atividades de vendas, orientar equipes e estabelecer metas para melhorar os resultados da empresa.
+
+- **Motorista de van escolar:** profissional responsável pelo transporte seguro dos estudantes entre suas casas e a escola, seguindo as regras de trânsito.
+
+- **Manicure e pedicure:** profissional que realiza cuidados com as unhas das mãos e dos pés, como limpeza, corte, lixamento e esmaltação.
+
+## Árvore Genealógica
+
+![Árvore Genealógica](arvore-genealogica.svg)
